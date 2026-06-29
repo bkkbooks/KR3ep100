@@ -1,0 +1,547 @@
+canonical_identifier: bkk:krp/KR3ep100/v1
+canonical_location: https://kanripo.org/bkk/KR3ep100/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 醫驗大成
+  identifiers:
+    krp: KR3ep100
+  tags:
+    kr-categories: KR3ep
+    tls-dates: dat04250
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ep100.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR3ep100_000.yaml, hash: 'sha256:0528f0e0578fbffa7fc20ba7ec2c1f807eb81eb5852e4ac8c5595feeab2aa10f'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3ep100_000.markers.yaml, hash: 'sha256:a860ed24b4213396e148db25b4004439da6f8d11da3437100e6f6c46b9aaaab5'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3ep100_jc_000-d2.h1s1
+    span:
+    - body
+    - 0
+    - 442
+  label: 衄血章
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep100_jc_000-d3.h1s1
+    span:
+    - body
+    - 442
+    - 1302
+  label: 咳血章
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep100_jc_000-d4.h1s1
+    span:
+    - body
+    - 1302
+    - 2267
+  label: 咯血章
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep100_jc_000-d4d32
+    span:
+    - body
+    - 2078
+    - 2158
+  label: 飲食即有血水吐出論
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep100_jc_000-d4d33
+    span:
+    - body
+    - 2158
+    - 2267
+  label: 失血難以補救
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep100_jc_000-d5.h1s1
+    span:
+    - body
+    - 2267
+    - 2951
+  label: 溺血章
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep100_jc_000-d5d22
+    span:
+    - body
+    - 2650
+    - 2832
+  label: 附溺血總論
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep100_jc_000-d5d23
+    span:
+    - body
+    - 2832
+    - 2951
+  label: 附小便黃濁不當清利論
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep100_jc_000-d6.h1s1
+    span:
+    - body
+    - 2951
+    - 4733
+  label: 便血章
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep100_jc_000-d6d66
+    span:
+    - body
+    - 4448
+    - 4733
+  label: 便血總論
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep100_jc_000-d7.h1s1
+    span:
+    - body
+    - 4733
+    - 5831
+  label: 痰症章
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep100_jc_000-d7d46
+    span:
+    - body
+    - 5592
+    - 5719
+  label: 痰飲
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep100_jc_000-d7d47
+    span:
+    - body
+    - 5719
+    - 5831
+  label: 痰核
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep100_jc_000-d8.h1s1
+    span:
+    - body
+    - 5831
+    - 6127
+  label: 麻木章
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep100_jc_000-d9.h1s1
+    span:
+    - body
+    - 6127
+    - 6510
+  label: 鬱症章
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep100_jc_000-d10.h1s1
+    span:
+    - body
+    - 6510
+    - 7288
+  label: 脾胃章
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep100_jc_000-d10d26
+    span:
+    - body
+    - 7112
+    - 7288
+  label: 脾虛誤食巴豆
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep100_jc_000-d11.h1s1
+    span:
+    - body
+    - 7288
+    - 9507
+  label: 泄瀉章
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep100_jc_000-d12.h1s1
+    span:
+    - body
+    - 9507
+    - 10516
+  label: 嘔吐章
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep100_jc_000-d13.h1s1
+    span:
+    - body
+    - 10516
+    - 11514
+  label: 噁心章
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep100_jc_000-d13d20
+    span:
+    - body
+    - 11063
+    - 11208
+  label: 治嘔治未治其風所以滿身疼痛
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep100_jc_000-d13d21
+    span:
+    - body
+    - 11208
+    - 11351
+  label: 久病後氣血大虧不能運行以致腹痛作嘔
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep100_jc_000-d13d22
+    span:
+    - body
+    - 11351
+    - 11514
+  label: 脾胃虛弱不可行氣之劑
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep100_jc_000-d14.h1s1
+    span:
+    - body
+    - 11514
+    - 11846
+  label: 翻胃章
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep100_jc_000-d15.h1s1
+    span:
+    - body
+    - 11846
+    - 13366
+  label: 傷寒章
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep100_jc_000-d15d2
+    span:
+    - body
+    - 11849
+    - 12072
+  label: 奪食
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep100_jc_000-d15d3
+    span:
+    - body
+    - 12072
+    - 12189
+  label: 傷寒不治症
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep100_jc_000-d15d4
+    span:
+    - body
+    - 12189
+    - 12321
+  label: 因寒下早胸前痞悶叫號不止
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep100_jc_000-d15d5
+    span:
+    - body
+    - 12321
+    - 12465
+  label: 熱症不服石膏湯必要發斑
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep100_jc_000-d15d6
+    span:
+    - body
+    - 12465
+    - 12774
+  label: 傷寒實症似虛
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep100_jc_000-d15d7
+    span:
+    - body
+    - 12774
+    - 12950
+  label: 傷寒外邪居胃異常飢餓極易誤人
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep100_jc_000-d15d8
+    span:
+    - body
+    - 12950
+    - 13366
+  label: 食復
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep100_jc_000-d16.h1s1
+    span:
+    - body
+    - 13366
+    - 14994
+  label: 感冒章
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep100_jc_000-d17.h1s1
+    span:
+    - body
+    - 14994
+    - 15943
+  label: 飲食傷章
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep100_jc_000-d17d34
+    span:
+    - body
+    - 15816
+    - 15943
+  label: 大便不通
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep100_jc_000-d18.h1s1
+    span:
+    - body
+    - 15943
+    - 17861
+  label: 黃疸章
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep100_jc_000-d18d62
+    span:
+    - body
+    - 17764
+    - 17861
+  label: 黃間疸不與老年人論
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep100_jc_000-d19.h1s1
+    span:
+    - body
+    - 17861
+    - 18733
+  label: 痞滿章
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep100_jc_000-d20.h1s1
+    span:
+    - body
+    - 18733
+    - 20407
+  label: 水腫章
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep100_jc_000-d21.h1s1
+    span:
+    - body
+    - 20407
+    - 22570
+  label: 臌脹章
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep100_jc_000-d21d66
+    span:
+    - body
+    - 22405
+    - 22570
+  label: 氣虛中滿
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep100_jc_000-d22.h1s1
+    span:
+    - body
+    - 22570
+    - 29713
+  label: 中風章
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep100_jc_000-d23.h1s1
+    span:
+    - body
+    - 29713
+    - 30847
+  label: 瘛瘲章
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep100_jc_000-d24.h1s1
+    span:
+    - body
+    - 30847
+    - 33667
+  label: 眩暈章
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep100_jc_000-d24d78
+    span:
+    - body
+    - 33418
+    - 33667
+  label: 驚悸補瀉兼施治法
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep100_jc_000-d25.h1s1
+    span:
+    - body
+    - 33667
+    - 43821
+  label: 虛損章
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep100_jc_000-d25d272
+    span:
+    - body
+    - 43420
+    - 43535
+  label: 參耆未能驟補不可遽用
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep100_jc_000-d25d273
+    span:
+    - body
+    - 43535
+    - 43821
+  label: 蓐勞冬旺見春脈決其必死
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep100_jc_000-d26.h1s1
+    span:
+    - body
+    - 43821
+    - 44493
+  label: 勞瘵章
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep100_jc_000-d26d26
+    span:
+    - body
+    - 44439
+    - 44493
+  label: 弱症不治論
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ep100_jc_000-d27.h1s1
+    span:
+    - body
+    - 44493
+    - 46088
+  label: 遺精章
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ep100_jc_000-d27d2
+    span:
+    - body
+    - 44496
+    - 46088
+  label: 附便濁
+  type: section
+  level: 2
+hash: sha256:116c0f41f7135fa042f7489c4f1225cd72ea335ec712224101de8a6d34fd441a
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
