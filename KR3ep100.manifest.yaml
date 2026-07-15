@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3ep100/v1
 canonical_location: https://kanripo.org/bkk/KR3ep100/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 醫驗大成
   identifiers:
@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3ep100_000.yaml, hash: 'sha256:2132611f3cff3f5f3db49933bf9a9eca14164a2d195ed7508ff11a16cbc76b3c'}
+  - {seq: 0, filename: KR3ep100_000.yaml, hash: 'sha256:44bc5a087eb17454517882ef4801c6a480875805d0acbf092724eb1c62dc0271'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ep100_000.markers.yaml, hash: 'sha256:93e8e606fc7ca13723107c1cecfd05bb9e67b3229ea9e12ebfc6120f6e6cba99'}
+  - {seq: 0, role: markers, filename: assets/KR3ep100_000.markers.yaml, hash: 'sha256:3403133612f6e1ef55b5b49314c0287ac4c18e4a876f342d474f20893dfe2c6b'}
 table_of_contents:
 - ref:
     seq: 0
@@ -541,4 +541,7 @@ table_of_contents:
   label: 附便濁
   type: section
   level: 2
-hash: sha256:471d46bee732088cf6c4ecfd37e3cec97ad88574df0052133f32756bbc697bd6
+hash: sha256:c37127a8593e6dcb4d8f43af4c7370cc729b8b57355e9543ddae9bdaac82416d
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
